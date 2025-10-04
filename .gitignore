@@ -1,0 +1,53 @@
+﻿# Build artifacts
+bin/
+obj/
+out/
+
+# Visual Studio / Rider / IDE caches
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs and diagnostics
+*.log
+logs/
+TestResult*/
+*.testlog
+*.trx
+
+# Coverage outputs
+coverage/
+*.coverage
+*.coveragexml
+*.opencover.xml
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# User secrets & configuration overrides
+secrets.json
+appsettings.*.local.json
+*.Secret.json
+
+# Docker / container artifacts
+*.pid
+*.swap
+**/docker-data/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Tooling artifacts
+.env
+.env.local
+node_modules/
+
+# BenchmarkDotNet results
+BenchmarkDotNet.Artifacts/
+
